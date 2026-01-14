@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Restaurant Délice</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- FontAwesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+.hero{
+background:url("https://images.unsplash.com/photo-1600891964599-f61ba0e24092") center/cover;
+height:90vh;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+text-align:center;
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<div class="container">
+<a class="navbar-brand" href="#">Restaurant Délice</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#">Accueil</a></li>
+<li class="nav-item"><a class="nav-link" href="#">Menu</a></li>
+<li class="nav-item"><a class="nav-link" href="#">À propos</a></li>
+<li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<div>
+<h1>Saveurs Authentiques</h1>
+<p>Découvrez notre cuisine unique</p>
+<button class="btn btn-warning">Voir le menu</button>
+</div>
+</section>
+
+<!-- MENU -->
+<section class="container my-5">
+<h2 class="text-center mb-4">Notre Menu</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1" class="card-img-top">
+<div class="card-body">
+<h5>Poulet braisé</h5>
+<p>Poulet mariné aux épices africaines</p>
+<span class="fw-bold">3 500 FCFA</span>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38" class="card-img-top">
+<div class="card-body">
+<h5>Pizza maison</h5>
+<p>Fromage fondant & légumes</p>
+<span class="fw-bold">4 000 FCFA</span>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1605478371310-a9f1b7fef43b" class="card-img-top">
+<div class="card-body">
+<h5>Poisson grillé</h5>
+<p>Servi avec alloco</p>
+<span class="fw-bold">3 000 FCFA</span>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- A PROPOS -->
+<section class="container my-5">
+<div class="row align-items-center">
+
+<div class="col-md-6">
+<img src="https://images.unsplash.com/photo-1555992336-03a23c0f91c5" class="img-fluid rounded">
+</div>
+
+<div class="col-md-6">
+<h2>À propos de nous</h2>
+<p>
+Restaurant Délice vous propose une cuisine traditionnelle
+avec des ingrédients frais et locaux.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="container my-5">
+<h2 class="text-center mb-4">Contact</h2>
+
+<form class="row g-3">
+<div class="col-md-6">
+<input type="text" class="form-control" placeholder="Nom">
+</div>
+
+<div class="col-md-6">
+<input type="email" class="form-control" placeholder="Email">
+</div>
+
+<div class="col-12">
+<textarea class="form-control" placeholder="Message"></textarea>
+</div>
+
+<div class="col-12 text-center">
+<button class="btn btn-primary">Envoyer</button>
+</div>
+</form>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center p-3">
+<p>© 2026 Restaurant Délice</p>
+<div>
+<i class="fab fa-facebook"></i>
+<i class="fab fa-instagram"></i>
+<i class="fab fa-twitter"></i>
+</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
